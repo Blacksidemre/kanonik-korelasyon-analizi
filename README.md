@@ -1,21 +1,14 @@
-Bu proje, kişilik özellikleri ile motivasyon düzeyleri arasındaki ilişkiyi incelemeyi amaçlamaktadır. Özellikle bireylerin boş zaman aktiviteleri ve fiziksel aktivite motivasyonları üzerinde odaklanılmıştır.
+# Kanonik korelasyon analizi
 
-Analizin Amacı
+Fiziksel aktivite motivasyonu ve kişilik özellikleri arasındaki çok değişkenli ilişkiyi inceleyen istatistik çalışması.
 
-Boş zamanlarında fiziksel aktivite yapan bireylerin motivasyonları ile kişilik özellikleri arasındaki ilişkiyi incelemek.
+[![Kanonik korelasyon proje görseli](https://blacksidemre.github.io/projects/canonical.png)](https://blacksidemre.github.io/projects/kanonik-korelasyon-analizi/)
 
-Elde edilen sonuçlar doğrultusunda anlamlı çıkarımlar yapmak ve önerilerde bulunmak.
+## Dosyalar
 
-Kişilik ve motivasyon arasındaki etkileşimi daha iyi anlamak.
+- [Excel analiz kitabı](Kanonik%20Korelasyon%20%281%29.xlsx)
+- [Portföy proje sayfası](https://blacksidemre.github.io/projects/kanonik-korelasyon-analizi/)
 
-Analiz Yöntemi
+## Yöntem
 
-Kanonik Korelasyon Analizi (Canonical Correlation Analysis) kullanılmıştır.
-
-Motivasyon ve kişilik değişkenleri arasındaki çok değişkenli ilişkiler değerlendirilmiştir.
-
-Sonuçlar ve Öneriler
-
-Analiz sonucunda kişilik özellikleri ile motivasyon arasında belirli düzeyde anlamlı ilişkiler gözlemlenmiştir.
-
-Bu sonuçlar, bireylerin fiziksel aktiviteye katılım motivasyonlarını artıracak stratejiler geliştirmede kullanılabilir.
+Kişilik ve motivasyon değişkenleri iki grup olarak ele alınır. Kanonik korelasyon, bu iki grubun doğrusal bileşimleri arasındaki ilişkiyi ölçer. Sonuçlar örneklem ve değişken seçimi kapsamında yorumlanır. Nedensel çıkarım için ayrı bir araştırma tasarımı gerekir.
